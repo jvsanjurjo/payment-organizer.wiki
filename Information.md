@@ -1,4 +1,4 @@
-# Links
+# Information
 Here are listed some links with useful information. 
 
 ## Budget
