@@ -4,6 +4,7 @@ Node backend and React frontend are served in the same domain, so when we deploy
 
 `
 app.use(express.static(path.resolve(__dirname, '../client/build')));
+
 app.get('*', (req, res) => {
     res.sendFile(path.resolve(__dirname, '../client/build', 'index.html'));
 });
